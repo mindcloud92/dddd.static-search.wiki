@@ -9,8 +9,9 @@ const {
 <br/>
 
 ### Arguments
-`data`
-- required
+<span style="color:red;background:blue;">required</span> `data`
+
+
 
 `options`
 - optional
